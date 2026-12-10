@@ -1,0 +1,1 @@
+document.querySelectorAll('form[name="quote"]').forEach(f=>{const s=f.querySelector('select[name="size"]');const p=new URLSearchParams(location.search).get('size');if(s&&p){[...s.options].forEach(o=>{if(o.value===p)s.value=p})}const h=f.querySelector('input[name="page"]');if(h)h.value=location.pathname});

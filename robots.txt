@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /thanks/
+
+Sitemap: https://sheffieldskip-hire.co.uk/sitemap.xml

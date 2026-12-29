@@ -52,3 +52,5 @@ footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr
 footer ul{list-style:none;padding:0;margin:0}footer li{margin:4px 0}
 .disclaimer{border-top:1px solid #34404e;margin-top:28px;padding-top:16px;font-size:.85rem}
 .skipvis{display:block;margin:6px 0 10px}
+.call-top{margin-left:10px;white-space:nowrap}.call-line{margin:0 0 10px;font-weight:700}.call-bar{display:none}
+@media(max-width:760px){.nav .call-top{display:none}.call-bar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--rust);color:#fff;text-align:center;font-weight:700;text-decoration:none;padding:14px 16px calc(14px + env(safe-area-inset-bottom,0px))}body.has-phone{padding-bottom:56px}}
